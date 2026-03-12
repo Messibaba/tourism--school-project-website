@@ -1,0 +1,283 @@
+
+/* GENERAL PAGE STYLING */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #00695c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #004d40;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc80;
+}
+
+/* GENERAL SECTION */
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/* LISTS */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #00695c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* HERO BANNER */
+.hero {
+    background-image: url("images/background.avif");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+/* HOMEPAGE WELCOME SECTION */
+.welcome-section {
+    text-align: center;
+}
+
+.welcome-section p {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+}
+
+/* HOMEPAGE BUTTON */
+.home-btn {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.home-btn:hover {
+    background-color: #e68900;
+}
+
+/* FORMS */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+form input,
+form select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+form input[type="submit"] {
+    background-color: #00695c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background-color: #004d40;
+}
+
+/* SUCCESS AND ERROR MESSAGES */
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border: 1px solid #c3e6cb;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border: 1px solid #f5c6cb;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* DESTINATION CARDS */
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card{
+    background: white;
+    width: 260px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3{
+    margin: 15px 0 10px 0;
+}
+
+.card p{
+    padding: 0 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* DESTINATION BOOK BUTTON */
+.book-btn {
+    display: inline-block;
+    background-color: #00695c;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.book-btn:hover {
+    background-color: #004d40;
+}
+
+/* GENERAL IMAGE STYLING */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* TABLE STYLING */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+table th {
+    background-color: #00695c;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* PAYMENT STATUS */
+.paid {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.pending {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.done {
+    color: #155724;
+    font-weight: bold;
+}
+
+/* PAY BUTTON INSIDE TABLE */
+.pay-btn {
+    background-color: #00695c;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.pay-btn:hover {
+    background-color: #004d40;
+}
